@@ -77,6 +77,23 @@ workload). The output is `build\ViceNativeELS.asi`. The ViceHook SDK is included
   patch checks the original bytes first and is undone when the key is released or the mod unloads.
 - Vehicle class and the police check (the game's own natives) decide where the "no lightbar" notice appears.
 
+## Reporting bugs
+
+Open an issue at [github.com/paulohenriquekavasouza/nativeelsvice/issues](https://github.com/paulohenriquekavasouza/nativeelsvice/issues)
+with:
+
+- **What happened and what you expected**, and the steps to get there: the vehicle (its name, and whether it was
+  spawned, taken from the street or an AI's), the keys or buttons you pressed, keyboard or controller.
+- **The `[ViceNativeELS]` lines from `ViceHook.log`**, from the start of that session. They hold the game build, every
+  vehicle you got in with its class and the patterns found, and every command with the state it left. Paste them as
+  text, in a code block.
+- **The versions**: ViceNativeELS (the release you downloaded), ViceHook and larp-amd.
+- **The other mods** in the `mods` folder. If you can, check whether it still happens with only ViceHook and
+  ViceNativeELS there.
+- A screenshot or short clip of the panel and the car when it is something you see.
+
+Search the open issues first: if yours is there, add your log and vehicle to it instead of opening a new one.
+
 ## Credits
 
 - [ViceHook](sdk/vicehook) SDK, MIT, by Ethan Aldrich: `sdk/vicehook` with its license and notice.
