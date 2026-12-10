@@ -79,7 +79,7 @@ workload). The output is `build\ViceNativeELS.asi`. The ViceHook SDK is included
 
 ## Reporting bugs
 
-Open an issue at [github.com/paulohenriquekavasouza/nativeelsvice/issues](https://github.com/paulohenriquekavasouza/nativeelsvice/issues)
+Open an issue at [github.com/paulohenriquekavasouza/vicenativeels/issues](https://github.com/paulohenriquekavasouza/vicenativeels/issues)
 with:
 
 - **What happened and what you expected**, and the steps to get there: the vehicle (its name, and whether it was
