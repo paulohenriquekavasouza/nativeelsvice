@@ -94,6 +94,12 @@ with:
 
 Search the open issues first: if yours is there, add your log and vehicle to it instead of opening a new one.
 
+## Support
+
+ViceNativeELS is free. If you'd like to support its development, you can donate on Ko-fi:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/phkisnice)
+
 ## Credits
 
 - [ViceHook](sdk/vicehook) SDK, MIT, by Ethan Aldrich: `sdk/vicehook` with its license and notice.
