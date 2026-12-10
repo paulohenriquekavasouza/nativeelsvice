@@ -1,4 +1,6 @@
-# ViceNativeELS
+<h1 align="center">
+    <img src="docs/logo.webp" alt="ViceNativeELS" width="640">
+</h1>
 
 ELS-style control of the emergency lights and siren for GTA VI, built on the game's own lightbar and siren systems.
 In a police car, ambulance or fire truck: lights only, siren on or muted, flash patterns, siren tones, the manual
